@@ -7,6 +7,11 @@ A local SOC investigation and security monitoring application built using Python
 
 
 \## Features
+## Application Screenshots
+
+![SOC AI Platform Screenshot 1](img1.png)
+
+![SOC AI Platform Screenshot 2](img2.png)
 
 
 
