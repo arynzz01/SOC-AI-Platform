@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+security_env/
+.env
+evidence/incidents.json
+reports/*.txt
+logs/*
